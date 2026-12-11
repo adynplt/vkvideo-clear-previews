@@ -15,16 +15,15 @@ when you click it.
 
 | Surface | Change |
 | --- | --- |
-| Video cards (`data-video-thumb`) | thumbnail blur removed, hide icon hidden |
-| Restricted player cover | backdrop blur and dark veil removed, warning text hidden, **Watch** left clickable |
-| Clips grid (desktop) | cover blur, dim layer and age-restricted notice hidden |
-| Clips grid (mobile) | same covers, via `clip_container_link` |
-| Mobile video cards | thumbnail blur, overlay veil and overlay title hidden |
+| Marked video cards (desktop and mobile) | Cover and backdrop blur removed; warning text and controls stay visible |
+| Restricted clips | Cover blur, decorative dim layer and non-interactive hide icon removed |
+| Ordinary cards | No changes |
 
 ## Scope and limits
 
 - CSS only (`GM_addStyle`); no network requests, no automatic clicks.
 - Desktop and mobile hosts: `vkvideo.ru`, `m.vkvideo.ru`, `vk.com`, `www.vk.com`, `m.vk.com`.
+- Verification pages (`/challenge.html`) are excluded.
 - Selectors follow VK's current `data-testid` attributes; a VK redesign may need an update.
 - It changes what a page displays, not what VK serves or what your account is allowed to see.
 
